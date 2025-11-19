@@ -1,0 +1,13 @@
+{
+    "stems": {
+        "KRail": {
+            "variables": {
+                "color": {
+                    "varient_A": ["RGB 1.0 0.0 0.0"],
+                    "varient_B": ["RGB 0.0 1.0 0.0"],
+                    "varient_C": ["RGB 0.0 0.0 1.0"]
+                        }
+                    }       
+                }
+            }
+}

@@ -1,0 +1,7 @@
+asgiref==3.10.0
+Django==5.2.8
+django-admin-cli==0.1.1
+django-filter==25.2
+djangorestframework==3.16.1
+sqlparse==0.5.3
+psyciopg2-binary==2.9.7
